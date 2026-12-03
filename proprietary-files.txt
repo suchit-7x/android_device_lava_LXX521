@@ -1,5 +1,10 @@
 # Missing
 vendor/etc/fstab.enableswap
+vendor/etc/fstab.enableswap_0g
+vendor/etc/fstab.enableswap_1g
+vendor/etc/fstab.enableswap_2g
+vendor/etc/fstab.enableswap_3g
+vendor/etc/fstab.enableswap_4g
 
 # Unpinned blobs from LAVA_LXX521_SW_B_V09_HW_V1.0_20261104
 
@@ -657,7 +662,10 @@ vendor/lib64/mt6878/imx682_mipi_raw_tuning.so;SYMLINK=vendor/lib64/imx682_mipi_r
 vendor/lib64/mt6878/s5k3l6_mipi_raw_tuning.so;SYMLINK=vendor/lib64/s5k3l6_mipi_raw_tuning.so
 
 # Connectivity
+vendor/bin/bt_dump
 vendor/bin/conninfra_loader
+vendor/bin/gps_dump
+vendor/bin/wifi_dump
 vendor/firmware/connfem.cfg
 vendor/firmware/conninfra.cfg
 vendor/firmware/soc7_0_ram_mcu_1_1_hdr.bin

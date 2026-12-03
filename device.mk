@@ -421,6 +421,7 @@ PRODUCT_PACKAGES += \
     wlan_assistant
 
 PRODUCT_PACKAGES += \
+    libnl.vendor \
     libwifi-hal-wrapper
 
 PRODUCT_COPY_FILES += \
