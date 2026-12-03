@@ -1,0 +1,6 @@
+service vendor.touch-hal-LXX521 /vendor/bin/hw/vendor.lineage.touch-service.LXX521
+    interface aidl vendor.lineage.touch.IHighTouchPollingRate/default
+    class hal
+    user system
+    group system
+    shutdown critical
