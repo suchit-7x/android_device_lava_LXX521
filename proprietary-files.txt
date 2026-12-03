@@ -1,3 +1,6 @@
+# Missing
+vendor/etc/fstab.enableswap
+
 # Unpinned blobs from LAVA_LXX521_SW_B_V09_HW_V1.0_20261104
 
 # Audio

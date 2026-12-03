@@ -22,3 +22,9 @@ Connectivity | GSM / HSPA / LTE / 5G, Wi-Fi 6, Bluetooth 5.2, GPS
 USB     | USB Type-C 2.0, OTG
 SIM     | Dual Nano-SIM (hybrid slot)
 Protection | IP64
+
+## Firmware / Blob Extraction
+
+Blobs are extracted from the stock OTA package:
+
+- **OTA Package:** https://android.googleapis.com/packages/ota-api/package/28195f24bc071769f85b8eca8fdf5a8aa49a8a47.zip
