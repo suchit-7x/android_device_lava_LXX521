@@ -5,6 +5,8 @@ vendor/etc/fstab.enableswap_1g
 vendor/etc/fstab.enableswap_2g
 vendor/etc/fstab.enableswap_3g
 vendor/etc/fstab.enableswap_4g
+vendor/lib64/libmpbase.so
+vendor/lib64/vendor.mediatek.hardware.mtklight-V1-ndk.so
 
 # Unpinned blobs from LAVA_LXX521_SW_B_V09_HW_V1.0_20261104
 
@@ -715,9 +717,7 @@ vendor/bin/hw/android.hardware.biometrics.fingerprint-service
 vendor/etc/init/fingerprint-default.rc
 vendor/etc/init/init.goodix.rc
 vendor/etc/vintf/manifest/fingerprint-default.xml
-vendor/lib64/android.hardware.biometrics.common-V3-ndk.so
-vendor/lib64/android.hardware.biometrics.fingerprint-V3-ndk.so
-vendor/lib64/hw/fingerprint.default.so
+vendor/lib64/hw/fingerprint.default.so;FIX_SONAME
 vendor/lib64/hw/libgf_hal.so
 vendor/lib64/hw/libvendor.goodix.hardware.biometrics.fingerprint.so
 
@@ -732,7 +732,6 @@ vendor/lib64/libfgauge_gm30.so
 vendor/bin/hw/android.hardware.gatekeeper-service.trustkernel
 vendor/etc/init/android.hardware.gatekeeper-service.trustkernel.rc
 vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.trustkernel.xml
-vendor/lib64/android.hardware.gatekeeper-V1-ndk.so
 
 # GNSS
 vendor/bin/hw/android.hardware.gnss-service.mediatek
@@ -1027,7 +1026,6 @@ vendor/bin/hw/android.hardware.secure_element@1.2-service-mediatek
 vendor/etc/init/android.hardware.secure_element@1.2-service-mediatek.rc
 
 # Sensors
-vendor/etc/init/android.hardware.sensors-service-multihal.rc
 vendor/lib64/hw/android.hardware.sensors@2.X-subhal-mediatek.so
 vendor/lib64/hw/sensors.dynamic_sensor_hal.so
 vendor/lib64/hw/sensors.mediatek.V2.0.so;FIX_SONAME
@@ -1062,7 +1060,7 @@ vendor/lib64/libMcClient.so
 vendor/lib64/libpl.so
 vendor/lib64/libteec.so
 vendor/lib64/libTEECommon.so
-vendor/lib64/libwv_trustkernel.so
+vendor/lib64/libwv_trustkernel.so;DISABLE_CHECKELF
 
 # Tether Offload
 vendor/bin/hw/tetheroffloadservice
@@ -1100,7 +1098,6 @@ vendor/bin/hw/android.hardware.vibrator-service.mediatek
 vendor/etc/init/vibrator-mtk-default.rc
 vendor/etc/vintf/manifest/vibrator-mtk-default.xml
 vendor/lib64/hw/vibrator.default.so
-vendor/lib64/libvibratorutils.so
 
 # VPU
 vendor/lib64/libmvpu_cic_ci_compiler.so
@@ -1140,17 +1137,12 @@ vendor/lib64/libvpu5.so
 
 # Wi-Fi
 vendor/bin/netdagent
-vendor/bin/wlan_assistant
-vendor/etc/init/android.hardware.wifi.supplicant-service.rc
-vendor/etc/init/hostapd.android.rc
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/init/netdagent.rc
-vendor/etc/init/wlan_assistant.rc
 vendor/etc/vintf/manifest/CommandService.xml
 vendor/etc/wifi/nvram/wfnv_desc_data_soc70.bin
 vendor/etc/wifi/nvram/wfnv_desc_map_soc70.bin
 vendor/etc/wifi/p2p_supplicant_overlay.conf
-vendor/etc/wifi/wpa_supplicant.conf
 vendor/etc/wifi/wpa_supplicant_overlay.conf
 vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
 vendor/lib64/libwifical.so

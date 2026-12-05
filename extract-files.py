@@ -94,7 +94,6 @@ _displayservice_ctor_vtable = (
 
 blob_fixups: blob_fixups_user_type = {
     ('vendor/bin/hw/android.hardware.security.keymint@3.0-service.trustkernel',
-     'vendor/lib64/android.hardware.gatekeeper-V1-ndk.so',
      'vendor/lib64/libwv_trustkernel.so'): blob_fixup()
         .replace_needed('android.hardware.security.keymint-V3-ndk.so', 'android.hardware.security.keymint-V3-ndk-v34.so'),
    
