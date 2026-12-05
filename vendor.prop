@@ -192,7 +192,9 @@ ro.board.platform=mt6878
 ro.product.board=k6878v1_64
 ro.soc.manufacturer=Mediatek
 ro.soc.model=MT6878
+ro.vendor.init.sensor.rc=init.sensor_2_0.rc
 ro.vendor.mediatek.platform=MT6878
+ro.vendor.rc=/vendor/etc/init/hw/
 
 # Media
 debug.stagefright.c2inputsurface=-1

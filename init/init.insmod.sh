@@ -32,8 +32,11 @@ if [ -f $cfg_file ]; then
       "enable") echo 1 > $arg ;;
       "modprobe")
         insmod_arg=${arg}
-        for partition in system_dlkm vendor
+        for partition in system_dlkm vendor vendor_dlkm
         do
+          if [ ! -f "/${partition}/lib/modules/modules.load" ]; then
+            continue
+          fi
           case ${insmod_arg} in
             "-b *" | "-b")
               arg="-b $(cat /${partition}/lib/modules/modules.load)" ;;
